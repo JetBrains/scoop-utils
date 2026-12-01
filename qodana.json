@@ -1,19 +1,19 @@
 {
-    "version": "2026.3.1",
+    "version": "2026.3.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/JetBrains/qodana-cli/releases/download/v2026.3.1/qodana_windows_x86_64.zip",
+            "url": "https://github.com/JetBrains/qodana-cli/releases/download/v2026.3.2/qodana_windows_x86_64.zip",
             "bin": [
                 "qodana.exe"
             ],
-            "hash": "33ed647c79468c68c016e72ce7f3f9483278143f5e5199da1d6159c2f5594ba2"
+            "hash": "14ea4dba86842e98c5c3d368fba2ed896d4c59ec90da18bf26cf61e7713356aa"
         },
         "arm64": {
-            "url": "https://github.com/JetBrains/qodana-cli/releases/download/v2026.3.1/qodana_windows_arm64.zip",
+            "url": "https://github.com/JetBrains/qodana-cli/releases/download/v2026.3.2/qodana_windows_arm64.zip",
             "bin": [
                 "qodana.exe"
             ],
-            "hash": "2cb2aa9017fca09c8ecafc6fa79ab6799794188d5811ae9fd0f1d51f46f99d49"
+            "hash": "6010a4618bc56020a249b7eeaa9b8960b6b4fe2fa991954f3798c97a5dd0acc6"
         }
     },
     "homepage": "https://github.com/JetBrains/qodana-cli",
