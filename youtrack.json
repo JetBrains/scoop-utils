@@ -1,19 +1,19 @@
 {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/JetBrains/youtrack-cli/releases/download/v1.0.0/youtrack_1.0.0_windows_x86_64.zip",
+            "url": "https://github.com/JetBrains/youtrack-cli/releases/download/v1.1.0/youtrack_1.1.0_windows_x86_64.zip",
             "bin": [
                 "youtrack.exe"
             ],
-            "hash": "53c721c9779871e2a43be2354f873102abf9ce820c5195f84aac6b455bd42811"
+            "hash": "89416d87a5d8762c79aca5fb39112effe148b393ad7ce39a2f763ae960c2e50a"
         },
         "arm64": {
-            "url": "https://github.com/JetBrains/youtrack-cli/releases/download/v1.0.0/youtrack_1.0.0_windows_arm64.zip",
+            "url": "https://github.com/JetBrains/youtrack-cli/releases/download/v1.1.0/youtrack_1.1.0_windows_arm64.zip",
             "bin": [
                 "youtrack.exe"
             ],
-            "hash": "fa6036149ca3833eb2ed25860bdb6f6f24ae3c9babe084e4464c7fba1c55fc82"
+            "hash": "628209c087e3094ba93e78635d1ae9e6cc76a72fe73221d7a80b2042d329e091"
         }
     },
     "homepage": "https://github.com/JetBrains/youtrack-cli",
